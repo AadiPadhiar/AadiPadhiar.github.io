@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "collage-app",
+    "name": "Collage App",
+    "category": "Android · Kotlin",
+    "summary": "An Android project for creating photo collages.",
+    "description": "I’ve been working on bringing camera capture into the app, including camera permissions, preview, and taking a photo in Jetpack Compose."
+  },
+  {
+    "slug": "corkboard",
+    "name": "Corkboard",
+    "category": "Team web project",
+    "summary": "A team web app with a React frontend and a MongoDB backend.",
+    "description": "Corkboard was built as a team project. The frontend and backend are in separate repositories.",
+    "links": {
+      "Frontend repository": "https://github.com/LucaMaiolo/Corkboard-Frontend",
+      "Backend repository": "https://github.com/LucaMaiolo/Corkboard-Backend"
+    }
+  },
+  {
+    "slug": "notegarden",
+    "name": "NoteGarden",
+    "category": "App · In progress",
+    "summary": "An app project I’m working on.",
+    "description": "NoteGarden is currently in development."
+  }
+]

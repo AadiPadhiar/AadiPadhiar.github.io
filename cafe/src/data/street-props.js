@@ -1,0 +1,23 @@
+export const streetProps = [
+  {"name":"flower-buckets","x":39,"y":93,"depth":108,"source":[0,0,32,16],"solid":[44,101,69,108]},
+  {"name":"sidewalk-sign-flower","x":94,"y":91,"depth":113,"source":[36,0,16,32],"solid":[98,107,107,113]},
+  {"name":"planter-box-pink","x":104,"y":93,"depth":109,"source":[72,0,32,16],"solid":[108,102,133,110]},
+  {"name":"sidewalk-sign-cup","x":190,"y":94,"depth":114,"source":[108,0,16,32],"solid":[194,109,202,114]},
+  {"name":"planter-box-red","x":200,"y":96,"depth":111,"source":[0,48,32,16],"solid":[204,104,229,112]},
+  {"name":"terrace-chair-left","x":218,"y":102,"depth":117,"source":[36,48,16,16],"solid":[222,114,229,118]},
+  {"name":"terrace-chair-right","x":237,"y":102,"depth":117,"source":[72,48,16,16],"solid":[241,114,249,118]},
+  {"name":"terrace-table","x":227,"y":96,"depth":111,"source":[108,48,16,16],"solid":[231,107,239,112]},
+  {"name":"patio-umbrella-mint","x":219,"y":79,"depth":110,"source":[0,96,32,32],"solid":[231,105,239,110]},
+  {"name":"sidewalk-sign-bread","x":303,"y":94,"depth":115,"source":[36,96,16,32],"solid":[307,110,315,115]},
+  {"name":"lamppost-classic-off","x":14,"y":79,"depth":127,"source":[72,96,16,48],"solid":[19,122,26,127]},
+  {"name":"lamppost-classic-off","x":323,"y":80,"depth":128,"source":[72,96,16,48],"solid":[328,123,335,128]},
+  {"name":"bench-wood-down","x":55,"y":178,"depth":193,"source":[108,96,32,16],"solid":[58,183,84,193]},
+  {"name":"bike-rack","x":195,"y":177,"depth":192,"source":[0,144,32,16],"solid":[197,183,223,192]},
+  {"name":"bicycle-mint","x":191,"y":179,"depth":194,"source":[36,144,32,16],"solid":[193,184,220,194]},
+  {"name":"sign-crosswalk","x":286,"y":159,"depth":191,"source":[72,144,16,32],"solid":[291,185,298,191]},
+  {"name":"fire-hydrant-red","x":310,"y":177,"depth":192,"source":[108,144,16,16],"solid":[314,184,321,192]},
+  {"name":"tree-apple","x":3,"y":159,"depth":205,"source":[0,192,32,48],"solid":[14,198,23,205]},
+  {"name":"tree-green","x":327,"y":161,"depth":207,"source":[36,192,32,48],"solid":[338,199,347,207]},
+  {"name":"wildflowers","x":100,"y":193,"depth":205,"source":[72,192,16,16]},
+  {"name":"wildflowers","x":241,"y":194,"depth":206,"source":[72,192,16,16]}
+];
