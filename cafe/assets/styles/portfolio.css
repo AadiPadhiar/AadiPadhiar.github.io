@@ -164,3 +164,16 @@ footer span { flex:none; width:32px; height:48px; background:url('../sprites/cha
   .business-card { grid-template-columns: 1fr; max-width: 23rem; }
   .card-sprite { float: right; }
 }
+
+/* Frame the central 850 × 500 area of the original desktop screenshot. */
+.corkboard-crop {
+  aspect-ratio: 850 / 500;
+  overflow: hidden;
+}
+.corkboard-crop img {
+  width: calc(100% * 2548 / 850);
+  max-width: none;
+  margin-left: calc(-100% * 854 / 850);
+  margin-top: calc(-100% * 451 / 850);
+}
+.case-story .api-figure { margin-bottom: 3rem; }

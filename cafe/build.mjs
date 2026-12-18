@@ -93,12 +93,25 @@ function projectVisual(project) {
       ${project.screenshots.map(({ src, alt, width, height }) => `<img src="${escape(src)}" alt="${escape(alt)}" width="${width}" height="${height}">`).join('')}
     </div><figcaption>${escape(project.caption)}</figcaption></figure>`;
   }
+  if (project.slug === 'corkboard') {
+    return `<figure class="case-figure">
+      <div class="corkboard-crop">
+        <img src="/assets/screenshots/corkboard-home.png" width="2548" height="1321"
+          alt="Corkboard’s homepage invites visitors to browse local tasks or log in.">
+      </div>
+      <figcaption>Corkboard’s home page gives visitors a starting point for finding work in their community.</figcaption>
+    </figure>`;
+  }
   if (project.screenshot) {
     return `<figure class="case-figure game-figure">
       <img src="${escape(project.screenshot)}" alt="${escape(project.screenshotAlt)}" width="${project.screenshotWidth}" height="${project.screenshotHeight}">
       <figcaption>${escape(project.caption)}</figcaption>
     </figure>`;
   }
+  return "";
+}
+
+function taskDiagram() {
   return `<figure class="case-figure api-figure">
     <div class="api-diagram">
       <div class="api-node"><strong>React client</strong><span>Browse or edit a listing</span></div>
@@ -142,6 +155,7 @@ for (const project of projects) {
             <section><h2>${escape(heading)}</h2>
               ${paragraphs.map((text) => `<p>${escape(text)}</p>`).join('')}
             </section>`).join('')}
+          ${project.slug === 'corkboard' ? taskDiagram() : ''}
         </div>
       </div>
     </article>
