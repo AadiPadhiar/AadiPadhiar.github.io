@@ -1,27 +1,167 @@
 [
   {
+    "slug": "breakpoint",
+    "name": "Breakpoint",
+    "category": "2D action-platformer · Game Programming final",
+    "summary": "A fast-paced action-platformer where a well-timed parry can turn an incoming shot into a way through the level.",
+    "stack": [
+      "JavaScript",
+      "HTML Canvas",
+      "Pixel art",
+      "Browser storage"
+    ],
+    "links": {
+      "Play on itch.io": "https://johnster2276.itch.io/breakpoint",
+      "View source on GitHub": "https://github.com/AadiPadhiar/Breakpoint"
+    },
+    "screenshot": "/assets/screenshots/breakpoint-parry.png",
+    "screenshotAlt": "Breakpoint’s factory tutorial, showing the player parrying an incoming projectile.",
+    "lede": "Parrying as a movement mechanic",
+    "caption": "Breakpoint’s tutorial lets players practice parry timing and directional launch before taking on the factory.",
+    "facts": [
+      [
+        "Context",
+        "Game Programming final"
+      ],
+      [
+        "Role",
+        "Game design and development"
+      ],
+      [
+        "Playable",
+        "Browser game on itch.io"
+      ]
+    ],
+    "story": [
+      [
+        "How sword attacks shape movement",
+        [
+          "Breakpoint started with a design question: what if dodging an enemy shot meant giving up a useful route? A timed sword swing lets the player parry a projectile, then launch in the direction they’re holding. A gunner can be a threat, a way onto a ledge, or both.",
+          "I used that mechanic to connect the factory’s encounters to its platforming. The arena gives players room to fight, and the multi-floor escape level lets them use parries to reach shortcuts. A directional dash gives them another way to cross gaps when there’s no shot to work with. If players jump above a guard and land a downward slash, the hit bounces them back into the air, giving them another option for movement."
+        ]
+      ],
+      [
+        "Learning the parry in the tutorial",
+        [
+          "I built a playable tutorial that lets players practice the sword timing and try different launch directions. It gives them a place to see what holding up changes before they have to do it in an encounter."
+        ]
+      ],
+      [
+        "Level progression",
+        [
+          "When players reach the next level, the game saves that unlock in the browser so they can return to the level after closing the game."
+        ]
+      ]
+    ],
+    "screenshotWidth": 1737,
+    "screenshotHeight": 978
+  },
+  {
     "slug": "collage-app",
-    "name": "Collage App",
-    "category": "Android · Kotlin",
-    "summary": "An Android project for creating photo collages.",
-    "description": "I’ve been working on bringing camera capture into the app, including camera permissions, preview, and taking a photo in Jetpack Compose."
+    "name": "Collage Organizer",
+    "category": "Android · Team project",
+    "summary": "An Android app for bringing everyone’s event photos together in one shared collection.",
+    "stack": [
+      "Kotlin",
+      "Jetpack Compose",
+      "CameraX",
+      "Firebase"
+    ],
+    "links": {
+      "View source on GitHub": "https://github.com/AadiPadhiar/CollageOrganizer-Public"
+    },
+    "lede": "Shared photo albums for group events",
+    "caption": "Two screens from the Android app: hosts set up an event, and guests join with the code they’re given.",
+    "facts": [
+      [
+        "Context",
+        "College team project"
+      ],
+      [
+        "Role",
+        "Camera flow and My Events"
+      ],
+      [
+        "Platform",
+        "Android"
+      ]
+    ],
+    "story": [
+      [
+        "Give the photos a place to go",
+        [
+          "At a party, everyone can take pictures and still go home with only their own. We designed Collage Organizer around one shared event album. The host sets an event window and a photo allowance, and guests join using a code.",
+          "That gave us a useful boundary for the experience: the event determines where a photo goes, when guests can upload, and how many photos they can add."
+        ]
+      ],
+      [
+        "Separate taking a photo from sharing it",
+        [
+          "I built the CameraX flow in Jetpack Compose. It requests camera permission, captures the image to a temporary file, and shows a preview before the user submits it. The camera ViewModel keeps track of the captured file and removes stale or failed captures.",
+          "Photo submission is a separate step so the user can review the shot first. The upload path checks the event timing, sends the image to Cloudinary, and writes the resulting photo record to Firestore. I also connected My Events to the shared event repository so hosted and joined events reflect the same data."
+        ]
+      ]
+    ],
+    "screenshots": [
+      {
+        "src": "/assets/screenshots/collage-create-event.png",
+        "alt": "Collage Organizer’s Create Event screen with fields for the event name, allowance, occasion, and dates.",
+        "width": 338,
+        "height": 717
+      },
+      {
+        "src": "/assets/screenshots/collage-join-event.png",
+        "alt": "The Join an Event screen with an event-code field.",
+        "width": 339,
+        "height": 724
+      }
+    ]
   },
   {
     "slug": "corkboard",
     "name": "Corkboard",
-    "category": "Team web project",
-    "summary": "A team web app with a React frontend and a MongoDB backend.",
-    "description": "Corkboard was built as a team project. The frontend and backend are in separate repositories.",
+    "category": "Full-stack web · Team project",
+    "summary": "A local task marketplace where people post jobs and freelancers make offers.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "MongoDB"
+    ],
     "links": {
-      "Frontend repository": "https://github.com/LucaMaiolo/Corkboard-Frontend",
-      "Backend repository": "https://github.com/LucaMaiolo/Corkboard-Backend"
-    }
-  },
-  {
-    "slug": "notegarden",
-    "name": "NoteGarden",
-    "category": "App · In progress",
-    "summary": "An app project I’m working on.",
-    "description": "NoteGarden is currently in development."
+      "Frontend repository": "https://github.com/AadiPadhiar/Corkboard-Frontend-Public",
+      "Backend repository": "https://github.com/AadiPadhiar/Corkboard-Backend-Public"
+    },
+    "lede": "From task listing to accepted offer",
+    "facts": [
+      [
+        "Context",
+        "Web Development II · 4 weeks"
+      ],
+      [
+        "Role",
+        "Task API and team coordination"
+      ],
+      [
+        "Team",
+        "Three developers"
+      ]
+    ],
+    "story": [
+      [
+        "Turn a notice into a task people can act on",
+        [
+          "We built Corkboard around a familiar idea: a neighborhood bulletin board where people advertise jobs and others offer to help. A listing needed enough detail for someone to decide whether the work was right for them. In Corkboard, that includes the description, pay, and estimated time.",
+          "We divided the work into users, tasks, and offers. I coordinated the team and owned the task system, which connected the React client to the Express API and MongoDB."
+        ]
+      ],
+      [
+        "Give the task API clear boundaries",
+        [
+          "I built five endpoints to create a task, list tasks, fetch an individual task, update it, and delete it. The task model validates fields and handles database operations. The controller handles the HTTP request and checks the session and task ownership on changes.",
+          "I used IDs to look up individual listings and kept validation in the model so the same checks apply across operations. The offers system has its own routes. That separation let us work on different features while agreeing on how a task and its offers fit together."
+        ]
+      ]
+    ]
   }
 ]

@@ -9,7 +9,10 @@ export default class CanvasScene {
   }
 
   show(room) {
-    this.backdrop.src = room.backdrop.src;
+    // Swap in the decoded image so the browser never paints the previous room
+    // while it resolves a new src on the visible image.
+    this.backdrop.replaceWith(room.backdrop);
+    this.backdrop = room.backdrop;
     this.backdrop.alt = room.description;
     this.view.classList.toggle('inside-cafe', room.id === 'cafe');
   }

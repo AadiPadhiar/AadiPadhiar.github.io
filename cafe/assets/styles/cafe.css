@@ -8,14 +8,13 @@
 body { margin: 0; }
 a { color: var(--green); text-underline-offset: .25em; }
 a:focus-visible { outline: 3px solid #b6563d; outline-offset: 4px; }
-.detail h1 { margin: 0; font-family: Georgia, serif; font-weight: 600; letter-spacing: -.045em; font-size: clamp(2.25rem, 4.5vw, 4.15rem); line-height: 1.03; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.detail { width: min(46rem, calc(100% - 2rem)); margin: 3rem auto; line-height: 1.6; }
-.detail .back { display: inline-block; margin-bottom: 1.5rem; }
-.detail .category { margin: 0 0 .4rem; color: #526957; }
-.detail .intro { font-size: 1.25rem; }
-.detail video, .detail img { display: block; max-width: 100%; max-height: 31rem; }
 .street-preview { position: relative; overflow: hidden; background: #293d34; }
+.loading-register .street-preview {
+  background: #222b2a url('../backgrounds/cafe-interior.png') center / contain no-repeat;
+  image-rendering: pixelated;
+}
+.loading-register .street-preview img { visibility: hidden; }
 .street-preview.inside-cafe { background: #222b2a; }
 .street-preview figure { margin: 0; }
 .street-preview :is(img, canvas) {
@@ -115,3 +114,46 @@ a:focus-visible { outline: 3px solid #b6563d; outline-offset: 4px; }
   color: #fff5dd;
 }
 .order-menu #order-keys { color: #b9cabe; font-size: .8em; }
+
+/* Hold the finished receipt through navigation. */
+.receipt-preview {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+.receipt-preview.ready {
+  visibility: visible;
+  animation: feed-receipt 520ms ease-out both;
+}
+@keyframes feed-receipt {
+  0% { clip-path: inset(0 0 100%); transform: translateY(-4rem); }
+  30% { clip-path: inset(0 0 68%); transform: translateY(-2rem); }
+  37% { clip-path: inset(0 0 67%); transform: translateY(-2rem); }
+  72% { clip-path: inset(0 0 14%); transform: translateY(-.5rem); }
+  90% { clip-path: inset(0); transform: translateY(0); }
+  96% { clip-path: inset(0); transform: translateY(-2px); }
+  100% { clip-path: inset(0); transform: translateY(0); }
+}
+
+/* Slide the browser's snapshot of the receipt over the live register. */
+::view-transition-group(root),
+::view-transition-new(root),
+::view-transition-old(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-old(root) { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .returning-to-register::view-transition-old(root) {
+    display: block;
+    z-index: 1;
+    animation: dismiss-receipt 270ms cubic-bezier(.42,0,.64,.96) both;
+  }
+}
+@keyframes dismiss-receipt {
+  to { transform: translateY(-100%); }
+}

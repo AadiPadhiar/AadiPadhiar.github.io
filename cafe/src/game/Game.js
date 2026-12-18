@@ -37,6 +37,7 @@ export default class Game {
       this.dialogue.onClose(() => { this.state = GameState.Explore; });
       this.keyboard.connect((event, key) => this.handleKey(event, key), () => this.state === GameState.Explore);
     }
+    if (returnToRegister && this.interaction === Interaction.Order) this.interact();
     requestAnimationFrame(this.frame);
   }
 

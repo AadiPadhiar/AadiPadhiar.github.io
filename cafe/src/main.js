@@ -18,5 +18,6 @@ const game = new Game({
   music: new Music(),
   controls: view.querySelector('.street-controls'),
 });
-const returnToRegister = new URLSearchParams(location.search).get('return') === 'register';
-await game.start(returnToRegister);
+const root = document.documentElement;
+await game.start(root.classList.contains('loading-register'));
+root.classList.remove('loading-register');
