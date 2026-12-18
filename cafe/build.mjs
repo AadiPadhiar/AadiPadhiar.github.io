@@ -95,10 +95,8 @@ function projectVisual(project) {
   }
   if (project.slug === 'corkboard') {
     return `<figure class="case-figure">
-      <div class="corkboard-crop">
-        <img src="/assets/screenshots/corkboard-home.png" width="2548" height="1321"
-          alt="Corkboard’s homepage invites visitors to browse local tasks or log in.">
-      </div>
+      <img src="/assets/screenshots/corkboard-home.png?v=2" width="850" height="500"
+        alt="Corkboard’s homepage invites visitors to browse local tasks or log in.">
       <figcaption>Corkboard’s home page gives visitors a starting point for finding work in their community.</figcaption>
     </figure>`;
   }
